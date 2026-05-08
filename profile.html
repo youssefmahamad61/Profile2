@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Youssef Mohamed | Web Developer</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet"/>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            gold: {
+              100: '#f5e6c3',
+              200: '#e8c97a',
+              300: '#d4a843',
+              400: '#b8860b',
+              500: '#9a6f00',
+            }
+          },
+          fontFamily: {
+            cairo: ['Cairo', 'sans-serif'],
+            playfair: ['Playfair Display', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+  <!-- Background Canvas -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-logo">YM</div>
+  </nav>
+
+  <!-- HERO -->
+  <div id="hero">
+    <div class="gold-line" style="position:absolute;top:0;left:0;right:0;"></div>
+    <span class="hero-badge">Web Developer · Applied Technology</span>
+    <h1 class="hero-name">Youssef Mohamed</h1>
+    <p class="hero-title">Web Developer · Grade 11 Technology</p>
+    <div class="hero-divider"></div>
+    
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about" class="reveal">
+    <p class="section-label">Introduction</p>
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about-grid">
+      <div class="about-item">
+        <div class="num">18</div>
+        <div class="label">Years Old</div>
+      </div>
+      <div class="about-item">
+        <div class="num">11</div>
+        <div class="label">Tech Grade</div>
+      </div>
+      <div class="about-item">
+        <div class="num">Web</div>
+        <div class="label">Specialization</div>
+      </div>
+    </div>
+
+    <p class="about-text">
+      I'm Youssef Mohamed, a Grade 11 Technology student at We Applied Technology School. I'm 18 years old and specialize in web development. Passionate about building distinctive digital experiences and constantly sharpening my skills every single day.
+    </p>
+
+    <div style="margin-top:1.5rem; padding: 1.5rem; border: 1px solid rgba(212,168,67,0.25); background: rgba(212,168,67,0.04);">
+      <div style="display:flex; gap:0.5rem; align-items:center; margin-bottom:0.75rem;">
+        <span style="color:var(--gold-mid);font-size:0.75rem;letter-spacing:0.2em;text-transform:uppercase;">School</span>
+      </div>
+      <p style="color:#ccc; font-size:1rem; line-height:1.8;">
+        We Applied Technology School
+      </p>
+    </div>
+  </section>
+
+  <!-- SOCIAL -->
+  <section id="social" class="reveal">
+    <p class="section-label">Connect</p>
+    <h2 class="section-title">Social Media</h2>
+
+    <div class="social-grid">
+
+      <a class="social-card" href="https://wa.me/qr/QC5RXBB2Z4DJA1" target="_blank" rel="noopener">
+        <span class="social-icon">📱</span>
+        <div>
+          <div class="social-name">WhatsApp</div>
+          <div class="social-handle">Message me</div>
+        </div>
+        <span class="social-arrow">→</span>
+      </a>
+
+      <a class="social-card" href="https://www.tiktok.com/@koran_egy1?_r=1&_t=ZS-96BrASvmsEx" target="_blank" rel="noopener">
+        <span class="social-icon">🎵</span>
+        <div>
+          <div class="social-name">TikTok</div>
+          <div class="social-handle">@koran_egy1</div>
+        </div>
+        <span class="social-arrow">→</span>
+      </a>
+
+      <a class="social-card" href="https://www.instagram.com/yo_sa_korean?igsh=NWZqNnRsaHRrcTk=" target="_blank" rel="noopener">
+        <span class="social-icon">📸</span>
+        <div>
+          <div class="social-name">Instagram</div>
+          <div class="social-handle">@yo_sa_korean</div>
+        </div>
+        <span class="social-arrow">→</span>
+      </a>
+
+      
+
+      <a class="social-card" href="https://www.snapchat.com/add/youssef_alkory1?share_id=Qd5KMB2_KoU&locale=ar-EG" target="_blank" rel="noopener">
+        <span class="social-icon">👻</span>
+        <div>
+          <div class="social-name">Snapchat</div>
+          <div class="social-handle">@youssef_alkory1</div>
+        </div>
+        <span class="social-arrow">→</span>
+      </a>
+
+      <a class="social-card" href="https://www.linkedin.com/in/youssef5-jojo-b1a5b233a?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener">
+        <span class="social-icon">💼</span>
+        <div>
+          <div class="social-name">LinkedIn</div>
+          <div class="social-handle">@youssef5-jojo</div>
+        </div>
+        <span class="social-arrow">→</span>
+      </a>
+
+      <a class="social-card" href="https://github.com/youssefmahamad61" target="_blank" rel="noopener">
+        <span class="social-icon">🐙</span>
+        <div>
+          <div class="social-name">GitHub</div>
+          <div class="social-handle">@youssefmahamad61</div>
+        </div>
+        <span class="social-arrow">→</span>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="gold-line" style="margin-bottom:2rem;"></div>
+    <div class="footer-name">Youssef Mohamed</div>
+    <p class="footer-copy">© 2026 · Web Developer · We Applied Technology School</p>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <button id="back-to-top" title="Back to Top">↑</button>
+
+  <script src="main.js"></script>
+</body>
+</html>
